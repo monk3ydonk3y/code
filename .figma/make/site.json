@@ -1,0 +1,10 @@
+{
+  "description": "A modern digital newspaper experience that helps readers in Galicia quickly discover local news, current events, and engaging stories.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
